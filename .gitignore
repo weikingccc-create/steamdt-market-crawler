@@ -1,0 +1,10 @@
+﻿
+__pycache__/
+*.pyc
+*.pyo
+*.log
+steamdt_runs/
+steamdt_items*.json
+steamdt_items*.csv
+.venv/
+venv/
